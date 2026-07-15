@@ -1,16 +1,71 @@
-# React + Vite
+# 🛍️ Nexus Shop
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive e-commerce frontend built with **React**, **Vite**, **Tailwind CSS v4**, and **React Router**. The project focuses on creating a clean, reusable, and responsive user interface using a component-based architecture.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** https://nexus-shop-app.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+📂 **GitHub Repository:** https://github.com/veenasingh-hq/nexus-shop
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 🎨 Modern and responsive UI
+- ⚛️ Built with React + Vite
+- 💨 Tailwind CSS v4
+- 🧩 Reusable React components
+- 🛍️ Hero section
+- 📦 Featured products section
+- 🏷️ Categories section
+- 🎁 Promotional offer banner
+- 📬 Newsletter section
+- 🦶 Professional footer
+- 📱 Mobile-friendly responsive layout
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React
+- Vite
+- Tailwind CSS v4
+- React Router
+- React Icons
+- JavaScript (ES6+)
+
+---
+
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/veenasingh-hq/nexus-shop.git
+
+cd nexus-shop
+
+npm install
+
+npm run dev
+```
+
+---
+
+## 📈 Future Improvements
+
+- Shopping Cart
+- Product Details Page
+- Authentication
+- Product Search
+- Category Filter
+- Dark Mode
+- API Integration
+- Checkout Flow
+
+---
+
+GitHub:
+https://github.com/veenasingh-hq
+
+---
+
+⭐ If you like this project, consider giving it a star!
